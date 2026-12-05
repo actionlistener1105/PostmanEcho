@@ -1,3 +1,4 @@
+[![Java CI with Gradle](https://github.com/actionlistener1105/TestAPI/actions/workflows/gradle.yml/badge.svg)](https://github.com/actionlistener1105/TestAPI/actions/workflows/gradle.yml)
 # aqa-code
 Код с лекций Автоматизация тестирования
 
